@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Megersa Tekalign - Full Stack Developer Portfolio" />
+  <meta name="keywords" content="Full Stack Developer, Web Developer, Portfolio, Megersa Tekalign" />
+  <meta name="author" content="Megersa Tekalign" />
+  <title>Megersa Tekalign | Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <!-- Boxicons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Megersa<span class="logo-dot">.</span>dev<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
+          <i class='bx bx-sun' id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Megersa Tekalign</h1>
+      <div class="hero-title">
+        <span class="title-prefix">I'm a </span>
+        <span class="typed-text" id="typedText"></span>
+        <span class="cursor">|</span>
+      </div>
+      <p class="hero-description">
+        Passionate Full Stack Developer crafting elegant, high-performance web applications.
+        I turn ideas into reality with clean code and modern design.
+      </p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary">
+          <i class='bx bx-send'></i> Hire Me
+        </a>
+        <a href="assets/Megersa_Tekalign_CV.pdf" class="btn btn-outline" download>
+          <i class='bx bx-download'></i> Download CV
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/" class="social-icon" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+        <a href="https://linkedin.com " class="social-icon" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+        <a href="https://twitter.com" class="social-icon" target="_blank" rel="noopener" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+        <a href="https://instagram.com" class="social-icon" target="_blank" rel="noopener" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="image-wrapper">
+        <div class="image-ring ring-1"></div>
+        <div class="image-ring ring-2"></div>
+        <img src="assets/merga.jpg" alt="Megersa Tekalign" class="profile-img"
+          onerror="this.src='https://ui-avatars.com/api/?name=Megersa+Tekalign&size=400&background=6c63ff&color=fff&bold=true'" />
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-subtitle">Get To Know</p>
+        <h2 class="section-title">About Me</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-image fade-in">
+          <div class="about-img-wrapper">
+            <img src="assets/dhabi2.jpg" alt="Megersa Tekalign"
+              onerror="this.src='https://ui-avatars.com/api/?name=Megersa+Tekalign&size=500&background=6c63ff&color=fff&bold=true'" />
+            <div class="about-img-overlay">
+              <span>Full Stack Developer</span>
+            </div>
+          </div>
+          
+        </div>
+        <div class="about-content fade-in">
+          <h3 class="about-heading">Full Stack Developer &amp; Problem Solver</h3>
+          <p class="about-text">
+            I'm <strong>Megersa Tekalign</strong>, a passionate Full Stack Developer with a deep love for
+            building modern, scalable, and user-friendly web applications. I specialize in both
+            frontend and backend technologies, delivering end-to-end solutions.
+          </p>
+          <p class="about-text">
+            My journey in web development started with curiosity and grew into a career driven by
+            creativity and technical excellence. I enjoy solving complex problems and turning
+            innovative ideas into functional digital products.
+          </p>
+          <div class="about-info-grid">
+            <div class="info-item">
+              <i class='bx bx-user'></i>
+              <div><span>Name</span><p>Megersa Tekalign</p></div>
+            </div>
+            <div class="info-item">
+              <i class='bx bx-envelope'></i>
+              <div><span>Email</span><p>megersatekalign95@gmail.com</p></div>
+            </div>
+            <div class="info-item">
+              <i class='bx bx-map'></i>
+              <div><span>Location</span><p>Adama, Ethiopia</p></div>
+            </div>
+            <div class="info-item">
+              <i class='bx bx-briefcase'></i>
+              <div><span>Status</span><p>Available for Work</p></div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Let's Talk <i class='bx bx-right-arrow-alt'></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-subtitle">What I Know</p>
+        <h2 class="section-title">My Skills</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card fade-in" data-skill="HTML" data-percent="95">
+          <div class="skill-icon"><i class='bx bxl-html5'></i></div>
+          <h4>HTML5</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+          <span class="skill-percent">95%</span>
+        </div>
+        <div class="skill-card fade-in" data-skill="CSS" data-percent="90">
+          <div class="skill-icon"><i class='bx bxl-css3'></i></div>
+          <h4>CSS3</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          <span class="skill-percent">90%</span>
+        </div>
+        <div class="skill-card fade-in" data-skill="JavaScript" data-percent="88">
+          <div class="skill-icon"><i class='bx bxl-javascript'></i></div>
+          <h4>JavaScript</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          <span class="skill-percent">88%</span>
+        </div>
+        <div class="skill-card fade-in" data-skill="PHP" data-percent="80">
+          <div class="skill-icon"><i class='bx bxl-php'></i></div>
+          <h4>PHP</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          <span class="skill-percent">80%</span>
+        </div>
+        <div class="skill-card fade-in" data-skill="MySQL" data-percent="82">
+          <div class="skill-icon"><i class='bx bx-data'></i></div>
+          <h4>MySQL</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+          <span class="skill-percent">82%</span>
+        </div>
+        <div class="skill-card fade-in" data-skill="Node.js" data-percent="85">
+          <div class="skill-icon"><i class='bx bxl-nodejs'></i></div>
+          <h4>Node.js</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          <span class="skill-percent">85%</span>
+        </div>
+        <div class="skill-card fade-in" data-skill="Express.js" data-percent="83">
+          <div class="skill-icon"><i class='bx bx-server'></i></div>
+          <h4>Express.js</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="83"></div></div>
+          <span class="skill-percent">83%</span>
+        </div>
+        <div class="skill-card fade-in" data-skill="MongoDB" data-percent="78">
+          <div class="skill-icon"><i class='bx bx-cylinder'></i></div>
+          <h4>MongoDB</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          <span class="skill-percent">78%</span>
+        </div>
+        <div class="skill-card fade-in" data-skill="Git" data-percent="90">
+          <div class="skill-icon"><i class='bx bxl-git'></i></div>
+          <h4>Git &amp; GitHub</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          <span class="skill-percent">90%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-subtitle">My Work</p>
+        <h2 class="section-title">Recent Projects</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card fade-in">
+          <div class="project-img">
+            <img src="assets/project1.jpg" alt="E-Commerce Website"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+            <div class="project-img-placeholder"><i class='bx bx-cart'></i></div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn"><i class='bx bxl-github'></i> GitHub</a>
+              <a href="#" class="overlay-btn"><i class='bx bx-link-external'></i> Live Demo</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>E-Commerce-shop-app</h3>
+            <p>A full-featured online store with product listings, shopping cart, checkout, and admin dashboard.</p>
+            <div class="project-tags">
+              <span>React (Vite)</span><span>Nodejs/express</span><span>MongoDB</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/megersa93/Ecommerce-shop-app" class="btn-sm btn-ghost"><i class='bx bxl-github'></i> GitHub</a>
+              <a href="#" class="btn-sm btn-primary-sm"><i class='bx bx-link-external'></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-in">
+          <div class="project-img">
+            <img src="assets/project2.jpg" alt="Note-book"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+            <div class="project-img-placeholder"><i class='bx bx-note'></i></div>
+            <div class="project-overlay">
+              <a href="https://github.com/megersa93/Note-book-by-react" class="overlay-btn"><i class='bx bxl-github'></i> GitHub</a>
+              <a href="#" class="overlay-btn"><i class='bx bx-link-external'></i> Live Demo</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Note-book</h3>
+            <p>A clean and fast note-taking app to quickly capture, organize, and manage your notes.</p>
+            <div class="project-tags">
+              <span>Node.js</span><span>Express</span><span>MongoDB</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn-sm btn-ghost"><i class='bx bxl-github'></i> GitHub</a>
+              <a href="#" class="btn-sm btn-primary-sm"><i class='bx bx-link-external'></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-in">
+          <div class="project-img">
+            <img src="assets/project3.jpg" alt="Portfolio Website"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+            <div class="project-img-placeholder"><i class='bx bx-group'></i></div>
+            <div class="project-overlay">
+              <a href="https://github.com/megersa93/social-media-app" class="overlay-btn"><i class='bx bxl-github'></i> GitHub</a>
+              <a href="#" class="overlay-btn"><i class='bx bx-link-external'></i> Live Demo</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Social-media-app</h3>
+            <p>A modern social media platform with user profiles, posts, likes, comments, and real-time interactions.</p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn-sm btn-ghost"><i class='bx bxl-github'></i> GitHub</a>
+              <a href="#" class="btn-sm btn-primary-sm"><i class='bx bx-link-external'></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-in">
+          <div class="project-img">
+            <img src="assets/project4.jpg" alt="Task Manager App"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+            <div class="project-img-placeholder"><i class='bx bx-book-open'></i></div>
+            <div class="project-overlay">
+              <a href="https://github.com/megersa93/Online-learning-platform" class="overlay-btn"><i class='bx bxl-github'></i> GitHub</a>
+              <a href="#" class="overlay-btn"><i class='bx bx-link-external'></i> Live Demo</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Online-learning-platform</h3>
+            <p>A full-featured e-learning platform with courses, video lessons, quizzes, and student progress tracking.</p>
+            <div class="project-tags">
+              <span>JavaScript</span><span>Node.js</span><span>MongoDB</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn-sm btn-ghost"><i class='bx bxl-github'></i> GitHub</a>
+              <a href="#" class="btn-sm btn-primary-sm"><i class='bx bx-link-external'></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-subtitle">What I Offer</p>
+        <h2 class="section-title">My Services</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class='bx bx-palette'></i></div>
+          <h3>Frontend Development</h3>
+          <p>Building beautiful, responsive, and interactive user interfaces with modern HTML, CSS, and JavaScript.</p>
+          <div class="service-number">01</div>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class='bx bx-server'></i></div>
+          <h3>Backend Development</h3>
+          <p>Developing robust server-side applications, REST APIs, and database architectures with Node.js and PHP.</p>
+          <div class="service-number">02</div>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class='bx bx-layer'></i></div>
+          <h3>Full Stack Development</h3>
+          <p>End-to-end web application development covering both client and server sides for complete solutions.</p>
+          <div class="service-number">03</div>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class='bx bx-devices'></i></div>
+          <h3>Responsive Web Design</h3>
+          <p>Creating pixel-perfect, mobile-first websites that look stunning on all screen sizes and devices.</p>
+          <div class="service-number">04</div>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class='bx bx-transfer'></i></div>
+          <h3>API Integration</h3>
+          <p>Seamlessly integrating third-party APIs and building custom RESTful APIs for your applications.</p>
+          <div class="service-number">05</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-subtitle">Get In Touch</p>
+        <h2 class="section-title">Contact Me</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info fade-in">
+          <h3>Let's Work Together</h3>
+          <p>Have a project in mind or want to collaborate? Feel free to reach out. I'm always open to discussing new opportunities.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon"><i class='bx bx-envelope'></i></div>
+              <div>
+                <span>Email</span>
+                <a href="mailto:megersa@example.com">megersatekalign95@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class='bx bx-phone'></i></div>
+              <div>
+                <span>Phone</span>
+                <a href="tel:+251 960379119">+251 960379119</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class='bx bx-map'></i></div>
+              <div>
+                <span>Location</span>
+                <p>Adama, Ethiopia</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/megersa93" class="social-icon" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+            <a href="https://linkedin.com" class="social-icon" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+            <a href="https://twitter.com" class="social-icon" target="_blank" rel="noopener" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+            <a href="https://instagram.com" class="social-icon" target="_blank" rel="noopener" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+          </div>
+        </div>
+        <div class="contact-form-wrapper fade-in">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <input type="text" id="name" name="name" placeholder=" " required />
+              <label for="name">Your Name</label>
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="email" placeholder=" " required />
+              <label for="email">Your Email</label>
+              <span class="form-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <input type="text" id="subject" name="subject" placeholder=" " required />
+              <label for="subject">Subject</label>
+              <span class="form-error" id="subjectError"></span>
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+              <label for="message">Your Message</label>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class='bx bx-send'></i> Send Message
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class='bx bx-check-circle'></i> Message sent successfully!
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <span class="logo-bracket">&lt;</span>Megersa<span class="logo-dot">.</span>dev<span class="logo-bracket">/&gt;</span>
+          </a>
+          <p>Full Stack Developer passionate about building modern web experiences.</p>
+          <div class="footer-socials">
+            <a href="https://github.com/megersa93" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-services">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Frontend Development</a></li>
+            <li><a href="#services">Backend Development</a></li>
+            <li><a href="#services">Full Stack Development</a></li>
+            <li><a href="#services">Responsive Design</a></li>
+            <li><a href="#services">API Integration</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Megersa Tekalign. All rights reserved.</p>
+        <p>Designed &amp; Built with <i class='bx bxs-heart'></i> by Megersa Tekalign</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class='bx bx-up-arrow-alt'></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
